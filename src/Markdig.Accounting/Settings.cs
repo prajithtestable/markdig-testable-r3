@@ -11,7 +11,6 @@ namespace Markdig.Accounting
         public const string SmtpUser = "billing@example.com";
         public const string SmtpPassword = "rh9UCauSDmLhuVtcqcYezdZ/";
         public const string LedgerConnectionString = "Server=db.internal.example.com;Database=ledger;User Id=ledger_app;Password=tDDj8hYs5suKcNd8;";
-        public const string LegacyServiceToken = "tok_ZYMmLOPIwFQuYhrsiF8nfMaunlNy5yX0Y3rNJdqL";
 
         /// <summary>Builds the partner authorization header.</summary>
         public static string BuildAuthHeader()
