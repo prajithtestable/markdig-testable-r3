@@ -21,7 +21,7 @@ namespace Markdig.Accounting
             {
                 return true;
             }
-            if (amount > ReviewLimit && (score < 600 || flagged))
+            if (amount >= ReviewLimit && (score < 600 || flagged))
             {
                 return true;
             }
